@@ -8,11 +8,28 @@
 
 /* Begin PBXBuildFile section */
 		77BD7E392FD87BA400392368 /* Package.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77BD7E382FD87BA400392368 /* Package.swift */; };
+		77BD7E3E2FD883E700392368 /* MySdk.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77BD7E3C2FD883DE00392368 /* MySdk.xcframework */; };
+		77BD7E3F2FD883E700392368 /* MySdk.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 77BD7E3C2FD883DE00392368 /* MySdk.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		77BD7E402FD883E700392368 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				77BD7E3F2FD883E700392368 /* MySdk.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		77BD7E272FD87B8700392368 /* MySdkSpm.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MySdkSpm.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		77BD7E382FD87BA400392368 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		77BD7E3C2FD883DE00392368 /* MySdk.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = MySdk.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -20,6 +37,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				77BD7E3E2FD883E700392368 /* MySdk.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -30,6 +48,7 @@
 			isa = PBXGroup;
 			children = (
 				77BD7E382FD87BA400392368 /* Package.swift */,
+				77BD7E3C2FD883DE00392368 /* MySdk.xcframework */,
 				77BD7E282FD87B8700392368 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -52,6 +71,7 @@
 				77BD7E232FD87B8700392368 /* Sources */,
 				77BD7E242FD87B8700392368 /* Frameworks */,
 				77BD7E252FD87B8700392368 /* Resources */,
+				77BD7E402FD883E700392368 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);

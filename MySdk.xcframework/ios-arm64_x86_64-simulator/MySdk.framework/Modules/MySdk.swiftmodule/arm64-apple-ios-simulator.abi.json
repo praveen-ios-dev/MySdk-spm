@@ -1,0 +1,75 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "MySdk",
+    "printedName": "MySdk",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MySdk",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PaymentManager",
+        "printedName": "PaymentManager",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "makePayment",
+            "printedName": "makePayment()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:5MySdk14PaymentManagerC04makeC0yyFZ",
+            "mangledName": "$s5MySdk14PaymentManagerC04makeC0yyFZ",
+            "moduleName": "MySdk",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:5MySdk14PaymentManagerC",
+        "mangledName": "$s5MySdk14PaymentManagerC",
+        "moduleName": "MySdk",
+        "declAttributes": [
+          "AccessControl",
+          "Final"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}
